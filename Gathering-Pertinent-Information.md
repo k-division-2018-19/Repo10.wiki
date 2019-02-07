@@ -35,16 +35,30 @@
 
 **Description:**Machine is about 1:6 scale, perfect for fun-size candy and other small toys/prizes.Footprint is ~15 x 18 x 24 inches, made from wood, stepper motors (Nema17) and an Arduino Mega. Stepper motors move the gantry and a servo motor controls the claw (giving the claw an analog grip, not just open/close).
 
-## **2.	DIY Arcade video game**
-![diy  arcade video game](https://tse2.mm.bing.net/th?id=OIP.tyVzCEQBfIvWIb0g5bAvvAHaOJ&pid=15.1&P=0&w=300&h=300)
+## **2.	DIY Magnetic Table Hockey With RGB Lights and Sensors**
+
+![arduino magnetic table hockey](https://hackster.imgix.net/uploads/attachments/382153/evive_magnetic_hockey_gcQuWU4tA5.jpg?auto=compress%2Cformat&w=200&h=200&fit=max)
+
+![diy  arduino magnetic table hockey](https://create.arduino.cc/projecthub/evive/diy-magnetic-table-hockey-with-rgb-lights-and-sensors-c940f1?ref=tag&ref_id=game&offset=8)
 
 **Description:**
-## **3.DIY claw machine**
-![diy claw machine](https://tse3.mm.bing.net/th?id=OIP.hvEsUCETk79VZjoe74LbRgAAAA&pid=15.1&P=0&w=300&h=300)
+
 
 **Description:**
-## **4.	DIY Retro arcade cabinet using Raspberry PI** 
+## **3.	DIY Retro arcade cabinet using Raspberry PI** 
 ![diy retro arcade cabinet using raspberry pi](https://tse2.mm.bing.net/th?id=OIP.jeDlWPgw0JDVXaRjyY7gnAHaGg&pid=15.1&P=0&w=186&h=164)
 
-**Description:**
+[Build Your Own DIY Retro Arcade Cabinet Using a Raspberry Pi Zero](https://www.electromaker.io/blog/article/diy-retro-arcade-cabinet)
 
+**Description:** Les Punder, blogger of the above mentioned website provides instructions on how to build miniature arcade cabinet that will play the majority of games using Raspberry Pi and series of guides. His process consists of 4 parts:
+Part 1 - Planning
+Part 2 - Component Selection
+Part 3 - Laser Cutting
+Part 4 - Assembly and Configuration
+
+## **4.	DIY 12 game machines using Raspberry PI** 
+![12 ways to build your own game](https://i.kinja-img.com/gawker-media/image/upload/s--1S4_1BMT--/c_scale,f_auto,fl_progressive,q_80,w_200/sq2oocg5wx8ikpwtjupi.jpg)
+
+[gizmodo.com](https://gizmodo.com/12-ways-to-build-your-own-retro-game-machine-1791770932)
+
+**Description:** This website describes 12 ways to create your own game machine. Some of them are creating a game console, turning a PC into retro emulator, building mini arcade cabinet etc. 
