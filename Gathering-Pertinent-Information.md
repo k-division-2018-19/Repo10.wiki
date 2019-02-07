@@ -14,7 +14,18 @@
 **Description:** The first video game systems used a cut-down form of the Basic Input/Output System (BIOS) to control hardware setup and initialize the system; this provided a very basic level of functionality, such as control of any input and output devices and control of the machine’s display. Modern systems tend to interact with hardware components directly, removing the need for this abstraction layer.
 # **2.Existing solutions:**
 ## **1.Key master game machine**
-![key master game](https://i2.wp.com/keymasterdirect.com/wp-content/uploads/2016/11/Key-Master-Mini-White-Cabinet_800.png?fit=800%2C800)
-**Description:** The kay master, a vending-machine game that awards prizes to those who can fit a key into a lock using a mechanical arm.
+![key master game](http://keymastermachine.com/wp-content/uploads/2016/02/Key-Master-Cabinet_rev-800.jpg)
+**Description:** The key master, a vending-machine game that awards prizes to those who can fit a key into a lock using a mechanical arm.
+
+## **2.Table top game machine**
+![Table top machine](https://www.mygamesroom.com.au/wp-content/uploads/ultra_mk2_1.jpg)
+**Description:** A Tabletop game machine has table like structure. The top of the table displays screen. on one of the side, controls are paced so as to control the display/game.
+
+## **3.Arcade video game machine**
+![arcade video game machine](https://images-na.ssl-images-amazon.com/images/I/41jiMBPTCgL._QL40_SX200_.jpg)
+
+**Description:** An arcade video game machine is a advanced version of traditional arcade game. It consists of a screen to display the game progress, a pallet attached to the front where the controls are placed. It is generally 6-7 feet in height.
+
+
 
 
