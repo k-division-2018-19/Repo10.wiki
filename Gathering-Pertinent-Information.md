@@ -25,7 +25,15 @@
 ![arcade video game machine](https://images-na.ssl-images-amazon.com/images/I/41jiMBPTCgL._QL40_SX200_.jpg)
 
 **Description:** An arcade video game machine is a advanced version of traditional arcade game. It consists of a screen to display the game progress, a pallet attached to the front where the controls are placed. It is generally 6-7 feet in height.
+# DIY projects
+## **1.DIY claw machine**
+![dye claw machine](https://tse1.mm.bing.net/th?id=OIP.lJ5u0hBBBobZQexJZToUTwHaJ4&pid=15.1&P=0&w=300&h=300)
 
+**Description:**
+## **2.	DIY Arcade video game**
+![diy  arcade video game](https://tse2.mm.bing.net/th?id=OIP.tyVzCEQBfIvWIb0g5bAvvAHaOJ&pid=15.1&P=0&w=300&h=300)
 
+**Description:**
+## **3.DIY claw machine**
 
 
