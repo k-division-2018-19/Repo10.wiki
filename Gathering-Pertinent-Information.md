@@ -1,3 +1,20 @@
+# **Need Statement**
+
+Team no 10
+
+
+TEAM MEMBERS:
+
+          Pratyusha Katti
+
+          Nischit Betageri
+
+          Pooja Salvagi
+
+          Pradyumna Bilagi
+
+
+
 # **Information sources:**
 
 ## **1.Wikipedia**
@@ -33,11 +50,12 @@
 
 [Arduino claw machine-instructable.com](https://www.instructables.com/id/Arduino-Claw-Machine-Version-4/)
 
-**Description:** Machine is about 1:6 scale, perfect for fun-size candy and other small toys/prizes.Footprint is ~15 x 18 x 24 inches, made from wood, stepper motors (Nema17) and an Arduino Mega. Stepper motors move the gantry and a servo motor controls the claw (giving the claw an analog grip, not just open/close).
+**Description:** rbates4 Explains how to build your own claw machine using woood, stepper motor, Arduino mega, etc
 
 ## **2.	DIY Magnetic Table Hockey With RGB Lights and Sensors**
 
-![arduino magnetic table hockey](https://hackster.imgix.net/uploads/attachments/382153/evive_magnetic_hockey_gcQuWU4tA5.jpg?auto=compress%2Cformat&w=200&h=200&fit=max)
+![arduinomagnetictablehockey
+(https://hackster.imgix.net/uploads/attachments/382153/evive_magnetic_hockey_gcQuWU4tA5.jpg?auto=compress%2Cformat&w=200&h=200&fit=max)
 
 ![diy  arduino magnetic table hockey](https://create.arduino.cc/projecthub/evive/diy-magnetic-table-hockey-with-rgb-lights-and-sensors-c940f1?ref=tag&ref_id=game&offset=8)
 
