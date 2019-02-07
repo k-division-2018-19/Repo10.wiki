@@ -37,5 +37,11 @@
 
 **Description:**
 ## **3.DIY claw machine**
+![diy claw machine](https://tse3.mm.bing.net/th?id=OIP.hvEsUCETk79VZjoe74LbRgAAAA&pid=15.1&P=0&w=300&h=300)
 
+**Description:**
+## **4.	DIY Retro arcade cabinet using Raspberry PI** 
+![diy retro arcade cabinet using raspberry pi](https://tse2.mm.bing.net/th?id=OIP.jeDlWPgw0JDVXaRjyY7gnAHaGg&pid=15.1&P=0&w=186&h=164)
+
+**Description:**
 
