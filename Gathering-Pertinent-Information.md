@@ -31,7 +31,7 @@
 ## **1.DIY claw machine**
 ![dye claw machine](https://cdn.instructables.com/FYY/7BBQ/IVO48ZMA/FYY7BBQIVO48ZMA.LARGE.jpg?auto=webp&width=200)
 
-[Arduino claw machine-instructable.com](https://www.instructables.com/id/Arduino-Claw-Machine/)
+[Arduino claw machine-instructable.com](https://www.instructables.com/id/Arduino-Claw-Machine-Version-4/)
 
 **Description:**
 ## **2.	DIY Arcade video game**
