@@ -62,3 +62,6 @@ Part 4 - Assembly and Configuration
 [gizmodo.com](https://gizmodo.com/12-ways-to-build-your-own-retro-game-machine-1791770932)
 
 **Description:** This website describes 12 ways to create your own game machine. Some of them are creating a game console, turning a PC into retro emulator, building mini arcade cabinet etc. 
+
+
+
