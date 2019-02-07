@@ -33,7 +33,8 @@
 
 [Arduino claw machine-instructable.com](https://www.instructables.com/id/Arduino-Claw-Machine-Version-4/)
 
-**Description:**
+**Description:**Machine is about 1:6 scale, perfect for fun-size candy and other small toys/prizes.Footprint is ~15 x 18 x 24 inches, made from wood, stepper motors (Nema17) and an Arduino Mega. Stepper motors move the gantry and a servo motor controls the claw (giving the claw an analog grip, not just open/close).
+
 ## **2.	DIY Arcade video game**
 ![diy  arcade video game](https://tse2.mm.bing.net/th?id=OIP.tyVzCEQBfIvWIb0g5bAvvAHaOJ&pid=15.1&P=0&w=300&h=300)
 
