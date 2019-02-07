@@ -30,6 +30,7 @@
 # DIY projects
 ## **1.DIY claw machine**
 ![dye claw machine](https://tse1.mm.bing.net/th?id=OIP.lJ5u0hBBBobZQexJZToUTwHaJ4&pid=15.1&P=0&w=300&h=300)
+[Arduino claw machine-instructable.com](https://www.instructables.com/id/Arduino-Claw-Machine/)
 
 **Description:**
 ## **2.	DIY Arcade video game**
