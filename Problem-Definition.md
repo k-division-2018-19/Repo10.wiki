@@ -64,8 +64,17 @@
 
 3. Working state- it should work in stationary state
 
-Revised problem definiton:
+Revised problem definition:
 
-"**"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable.  the height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode."**
+**"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable.  the height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode."**
 
-Establishing Functions:
+## **Establishing Functions:**
+
+1.It should not feature multi player mode
+2.It should have musical effect
+3.It should use a computer to work
+
+
+Revised problem definition:
+
+**"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable.  the height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode.It should not feature multi player mode. It should have musical effect. It should use a computer to work"**
