@@ -33,7 +33,7 @@
 
 [Arduino claw machine-instructable.com](https://www.instructables.com/id/Arduino-Claw-Machine-Version-4/)
 
-**Description:**Machine is about 1:6 scale, perfect for fun-size candy and other small toys/prizes.Footprint is ~15 x 18 x 24 inches, made from wood, stepper motors (Nema17) and an Arduino Mega. Stepper motors move the gantry and a servo motor controls the claw (giving the claw an analog grip, not just open/close).
+**Description:** Machine is about 1:6 scale, perfect for fun-size candy and other small toys/prizes.Footprint is ~15 x 18 x 24 inches, made from wood, stepper motors (Nema17) and an Arduino Mega. Stepper motors move the gantry and a servo motor controls the claw (giving the claw an analog grip, not just open/close).
 
 ## **2.	DIY Magnetic Table Hockey With RGB Lights and Sensors**
 
