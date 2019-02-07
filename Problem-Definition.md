@@ -70,9 +70,11 @@ Revised problem definition:
 
 ## **Establishing Functions:**
 
-1.It should not feature multi player mode
-2.It should have musical effect
-3.It should use a computer to work
+1.It should not feature multi player mode.
+
+2.It should have musical effect.
+
+3.It should use a computer to work.
 
 
 Revised problem definition:
