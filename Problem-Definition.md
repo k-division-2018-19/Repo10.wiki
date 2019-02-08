@@ -5,12 +5,12 @@
 |2. Should the device be portable?|Yes, it Should|Objective|
 |3.How will the device be used as?(Learning/Entertainment)|Entertainment|Objective|
 |4. should the device be easy to maintain|Yes|Objective|
-|4. What size the machine can be?|Not more than 2 feet in height|Constraint|
-|5.What is the maximum weight that the machine can be?|1 to 2kgs|Constraint|
-|6. Should the device be stationary or work in motion?|Stationary|Constraint|
-|7. Should the device feature multiplayer mode?|Not necessarily|Function|
-|8.Should the machine have musical effect?|Not Necessarily|Function|
-|9.Should the game machine require computer to work?|Not Necessarily|Function|
+|5. What size the machine can be?|Not more than 2 feet in height|Constraint|
+|6.What is the maximum weight that the machine can be?|1 to 2kgs|Constraint|
+|7. Should the device be stationary or work in motion?|Stationary|Constraint|
+|8. Should the device feature multiplayer mode?|Not necessarily|Function|
+|9.Should the machine have musical effect?|Not Necessarily|Function|
+|10.Should the game machine require computer to work?|Not Necessarily|Function|
 ## **Requirement Obtained Through Basic Research And Customer Interaction:**
 |Sl.no|Requirements|
 |-|-|
