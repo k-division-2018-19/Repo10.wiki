@@ -36,9 +36,9 @@
 |4|Easy to maintain|
 |5|User friendly|
 ## **Prioritizing the identified design obectives:**
-|Objective|Age group|Portable|Entertaining|Easy to maintain|User friendly|Score|
+|Objective|Age group of 8 to 12 year old children|Portable|Entertaining|Easy to maintain|User friendly|Score|
 |-|-|-|-|-|-|-|
-|Age group of 8 to 12 year olds|***|0|0|0|0|0|
+|Age group of 8 to 12 year old children|***|0|0|0|0|0|
 |Portable|1|***|0|0|0|1|
 |Entertaining|1|1|***|1|0|3|
 |Easy to maintain|1|1|0|***|0|2|
@@ -57,7 +57,10 @@
 
  Based on the information gathered through interaction with client and initial survey, the problem statement is formulated as follows:
 
+### **Objectives:**
+
 **Version 1.1**
+
 **"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable."**
 
 ## **Identifying Constraints:**
@@ -68,11 +71,17 @@
 
 3. Working state- it should work in stationary state.
 
-Revised problem definition:
+4. Cost of product- The device should cost less than 4000 INR.
+
+5. Time- The device should be completed in 4 weeks of time.
+
+
+
+### Revised problem definition:
 
 **Version 1.2**
 
-**"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable.  the height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode."**
+**"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable.  the height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. Its cost should be less than 4000 INR. Its production should be finished by 4 weeks from the start date"**
 
 ## **Establishing Functions:**
 
@@ -82,9 +91,10 @@ Revised problem definition:
 
 3.It should use a computer to work.
 
+4.It should display result(Winner name, player who won in 3 trials, Least time taken to complete the game).
 
-Revised problem definition:
+### Revised problem definition:
 
 **Version 1.3**
 
-**"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable. The height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. It should not feature multi player mode. It should have musical effect. It should use a computer to work"**
+**"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable. The height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. It should feature multi player as well as single player mode. It should have musical effect. It should use a computer to work.It should display result(Winner name, player who won in 3 trials, Least time taken to complete the game)."**
