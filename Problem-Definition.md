@@ -12,10 +12,10 @@
 |9. Should the device feature single/multi player mode?|It should feature both player modes|Function|
 |10.Should the machine have musical effect?|Yes. It should have sound effects|Function|
 |10.Should the game machine require computer to work?|Yes, it should be computer operated|Function|
-|11. 
+
 ## **Requirement Obtained Through Basic Research And Customer Interaction:**
 |Sl.no|Based on the observation from Lit. survey|Requirements|
-|-|-|
+|-|-|-|
 |Based on audiences in the mall who are more inclined towards game activities|It should be suitable to 8 to 12 year old children|
 |Based on availability of place in malls|The machine should be portable|
 |Based on the users(i.e, children) the device should be engaging|It should be entertaining|
