@@ -150,4 +150,4 @@ They are simple switch mechanism for controlling some aspects of machine. They a
 |7.|Arduino Board|750|
 |8.|IR Sensor|27|
 |9.|Push Buttons|20|
-|-|Total|1141|
+|-|Total|1,141|
