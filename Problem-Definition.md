@@ -69,7 +69,9 @@
 3. Working state- it should work in stationary state.
 
 Revised problem definition:
+
 **Version 1.2**
+
 **"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable.  the height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode."**
 
 ## **Establishing Functions:**
