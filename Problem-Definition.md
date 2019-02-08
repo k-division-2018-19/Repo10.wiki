@@ -16,14 +16,14 @@
 ## **Requirement Obtained Through Basic Research And Customer Interaction:**
 |Sl.no|Based on the observation from Lit. survey|Requirements|
 |-|-|-|
-|Based on audiences in the mall who are more inclined towards game activities|It should be suitable to 8 to 12 year old children|
-|Based on availability of place in malls|The machine should be portable|
-|Based on the users(i.e, children) the device should be engaging|It should be entertaining|
-|To reduce the cost of maintainance|The device should be easy to maintain|
-|Based on weight of machine to carry easily|The device should be less than 2 kg|
-|To carry it form production place to  usage place|Size of machine should be less than 2 feet in height|
-|To provide stable environment|It should be stationary|
-|Based on the purpose to entertain the player|It should have Musical effect|
+|-|Based on audiences in the mall who are more inclined towards game activities|It should be suitable to 8 to 12 year old children|
+|-|Based on availability of place in malls|The machine should be portable|
+|-|Based on the users(i.e, children) the device should be engaging|It should be entertaining|
+|-|To reduce the cost of maintainance|The device should be easy to maintain|
+|-|Based on weight of machine to carry easily|The device should be less than 2 kg|
+|-|To carry it form production place to  usage place|Size of machine should be less than 2 feet in height|
+|-|To provide stable environment|It should be stationary|
+|-|Based on the purpose to entertain the player|It should have Musical effect|
 
 ## **Identifying designer's objectives:**
 |Sl.No.|Objectives|
