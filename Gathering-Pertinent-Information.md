@@ -118,19 +118,19 @@ It is used to build and test circuits. It is a temporary prototype with electron
 
 The term "jumper wire" simply refers to a conducting wire that establishes an electrical connection between two points in a circuit. You can use jumper wires to modify a circuit or to diagnose problems in a circuit.
 
-## **Arduino boards:**
+## **7.Arduino boards:**
 
 ![Arduino boards](https://www.arduino.cc/en/uploads/Products/all-retired.jpg)
 
 They are used to build digital devices and interactive objects. Arduino board use a variety of microprocessors and controllers. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models. The programming language used here is C and C++.
 
-## **IR sensor:**
+## **8.IR sensor:**
 
 ![IR sensor](https://images-na.ssl-images-amazon.com/images/I/61gbfMxD%2BrL._SX342_.jpg)
 
 An IR sensor can measure the heat of an object as well as detects the motion.
 
-## **Push buttons:**
+## **9.Push buttons:**
 
 ![Push buttons](https://images-na.ssl-images-amazon.com/images/I/219Hg8lpB5L.jpg)
 
@@ -145,5 +145,7 @@ They are simple switch mechanism for controlling some aspects of machine. They a
 |4.|LED|19|
 |5.|Breadboard|40|
 |6.|Jumper wires|7|
-
-
+|7.|Arduino Board|750|
+|8.|IR Sensor|27|
+|9.|Push Buttons|20|
+||Total|1141|
