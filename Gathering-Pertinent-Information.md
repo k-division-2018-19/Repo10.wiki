@@ -9,7 +9,7 @@ TEAM MEMBERS:
 
           Nischith Betageri
 
-          Pooja Salvagi
+          Pooja Savalagi
 
           Pradyumna Bilagi
 
@@ -54,15 +54,13 @@ TEAM MEMBERS:
 
 ## **2.	DIY Magnetic Table Hockey With RGB Lights and Sensors**
 
-![arduinomagnetictablehockey
-(https://hackster.imgix.net/uploads/attachments/382153/evive_magnetic_hockey_gcQuWU4tA5.jpg?auto=compress%2Cformat&w=200&h=200&fit=max)
+![DIY magnetic hockey table](https://cdn.instructables.com/FGK/MV78/JA36QXFP/FGKMV78JA36QXFP.SMALL.jpg)
 
-![diy  arduino magnetic table hockey](https://create.arduino.cc/projecthub/evive/diy-magnetic-table-hockey-with-rgb-lights-and-sensors-c940f1?ref=tag&ref_id=game&offset=8)
+[DIY magnetic hockey table](https://create.arduino.cc/projecthub/evive/diy-magnetic-table-hockey-with-rgb-lights-and-sensors-c940f1?ref=tag&ref_id=game&offset=8)
 
-**Description:**
+**Description:** The ball moves back and forth due to force from magnets placed inside it. Arduino micro controllers handle how the behaves when its hit. An obstacle detection sensors is used to count goals and keep track of time.
 
 
-**Description:**
 ## **3.	DIY Retro arcade cabinet using Raspberry PI** 
 ![diy retro arcade cabinet using raspberry pi](https://tse2.mm.bing.net/th?id=OIP.jeDlWPgw0JDVXaRjyY7gnAHaGg&pid=15.1&P=0&w=186&h=164)
 
@@ -82,33 +80,60 @@ Part 4 - Assembly and Configuration
 **Description:** This website describes 12 ways to create your own game machine. Some of them are creating a game console, turning a PC into retro emulator, building mini arcade cabinet etc. 
 
 
-Components and sub-components:
+# **Components and sub-components:**
 
-Dc motors:
+## Dc motors:
+
+![DC motor](https://4.imimg.com/data4/RN/GF/MY-15110710/dc-motor-small-size-3-to-9v-3000rpm-500x500.jpg)
+
 Dc motors are widely used in tools toys mills and appliances. They don’t require any additional components, they work by connecting them to a battery. A dc motor works on principle that when a current carrying conductor is placed in a magnetic field, it experiences a mechanical force. In a practical DC motor, the armature is the current carrying the conductor, and the field provides magnetic field. The speed of the rotating motor can be controlled by varying armature resistance or supply voltage or magnetic flux due to windings.
 
-Servomotors:
+## Servomotors:
+
+![Servo motor](https://images-eu.ssl-images-amazon.com/images/I/41Y5VWjAeQL._SX342_QL70_.jpg)
+
 Servomotors are used in applications such as  robotics, CNC machinery or automated manufacturing. They consist of dc motor, potentiometer, and a control circuit. As the motor rotates, the potentiometer’s resistance changes, hence the control circuit regulates how much movement is there and in which direction. Servos are controlled by sending an electrical pulse of variable width, or pulse width modulation (PWM).
 
-Resistors:
+## Resistors:
+
+![resistors](https://5.imimg.com/data5/FN/KR/MY-9350262/10-k-ohm-resistor-1-4-watt-100-pack-500x500.jpg)
+
 We use resistors almost in every electronic device. They are used to bring out a voltage drop, to sense temperature, to sense stress or pressure changes. They work in quite simple way. When they are used to cause voltage drop, they restrict/minimise current flow. While sensing temperature, they work on principle that cross resistivity of resistance changes with respect to temperature. Change in stress could affect the working of resistor in ICs.
 
 LEDs:
+
+![LEDs](https://3.imimg.com/data3/DB/HA/MY-8890934/diffused-water-clear-leds-250x250.jpg)
+
 LEDs are used everywhere in electronic devices for their low maintenance, light weight, high lifespans. They work on simple principle: when current flows through a LED, it emits light. 
 
 Breadboard:
+
+![Breadboard](https://upload.wikimedia.org/wikipedia/commons/thumb/1/19/Electronics-White-Breadboard.jpg/220px-Electronics-White-Breadboard.jpg)
+
 It is used to build and test circuits. It is a temporary prototype with electronics. 
 
 Jumper wires:
+
+![Jumper wires](https://images-na.ssl-images-amazon.com/images/I/41LBjtnR6PL._SX385_.jpg)
+
 The term "jumper wire" simply refers to a conducting wire that establishes an electrical connection between two points in a circuit. You can use jumper wires to modify a circuit or to diagnose problems in a circuit.
 
 Arduino boards:
+
+![Arduino boards](https://www.arduino.cc/en/uploads/Products/all-retired.jpg)
+
 They are used to build digital devices and interactive objects. Arduino board use a variety of microprocessors and controllers. The boards feature serial communications interfaces, including Universal Serial Bus (USB) on some models. The programming language used here is C and C++.
 
 IR sensor:
+
+![IR sensor](https://images-na.ssl-images-amazon.com/images/I/61gbfMxD%2BrL._SX342_.jpg)
+
 An IR sensor can measure the heat of an object as well as detects the motion.
 
 Push buttons:
+
+![Push buttons](https://images-na.ssl-images-amazon.com/images/I/219Hg8lpB5L.jpg)
+
 They are simple switch mechanism for controlling some aspects of machine. They are generally made up of hard material such as plastic or metal. The surface if flat or bent inwards in curve form to fit a user’s finger. The "push-button" has been utilized in calculators, push-button telephones, kitchen appliances, and various other mechanical and electronic devices, home and commercial.
 
 
