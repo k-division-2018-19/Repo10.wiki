@@ -137,6 +137,7 @@ An IR sensor can measure the heat of an object as well as detects the motion.
 They are simple switch mechanism for controlling some aspects of machine. They are generally made up of hard material such as plastic or metal. The surface if flat or bent inwards in curve form to fit a user’s finger. The "push-button" has been utilized in calculators, push-button telephones, kitchen appliances, and various other mechanical and electronic devices, home and commercial.
 
 |Sl.No|Components and sub components|Mechanisms/Working Principle identified|Links|
+|-|-|-|-|
 |1.|DC Motor|A DC motor is a device that converts electrical energy into mechanical energy. It works on the basis of Fleming's left hand rule|[DC motor](https://www.electronics-tutorials.ws/io/io_7.html)|
 
 |2.|Servo motor|A servo motor is an electrical device which can push or rotate an object|It works by using positive feedback system to control motion and position of the shaft|[Servo motor](https://www.edgefx.in/servo-motor-types-and-working-principle/)|
