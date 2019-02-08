@@ -136,6 +136,18 @@ An IR sensor can measure the heat of an object as well as detects the motion.
 
 They are simple switch mechanism for controlling some aspects of machine. They are generally made up of hard material such as plastic or metal. The surface if flat or bent inwards in curve form to fit a user’s finger. The "push-button" has been utilized in calculators, push-button telephones, kitchen appliances, and various other mechanical and electronic devices, home and commercial.
 
+|Sl.No|Components and sub components|Mechanisms/Working Principle identified|Links|
+|1.|DC Motor|A DC motor is a device that converts electrical energy into mechanical energy. It works on the basis of Fleming's left hand rule|
+|2.|Servo motor|A servo motor is an electrical device which can push or rotate an object|It works by using positive feedback system to control motion and position of the shaft|
+|3.|Resistors|They work on principle that cross resistivity of resistance changes with respect to temperature.|
+|4.|LED|They work by emitting light when electricity is supplied.|
+|5.|Breadboard|Electronic components are interconnected by inserting their leads or terminals into the holes and making connections through wires.|
+|6.|Jumper wires| They are fitted by inserting their end connectors into the slots provided in a breadboard|
+|7.|Arduino Board| It works by connecting it to a computer with a USB cable. The board can be programmed with Arduino software (IDE).|
+|8.|IR Sensor|An IR sensor detects thermal radiations. The emitter is an IR LED and detector is IR photodiode that is sensitive to IR light of the same wavelength as that emitted by the IR LED.|
+|9.|Push Buttons|It works on simple mechanism called push-to-make. Initially it remains off state, but when it is pressed, it allows the current to pass through it.|
+ 
+
 # **Cost estimation**
 
 |Sl.No|Item|Price (in rupees per piece)|
