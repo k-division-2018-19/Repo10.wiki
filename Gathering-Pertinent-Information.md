@@ -1,17 +1,18 @@
-# **Need Statement**
+# **Need Statement: Game Machine**
+## **A new shopping mall which has opened in Hubballi is interested to have an innovative, interactive robotic game in their gaming center. Though claw machine was mentioned by the client as an example, she is not very keen on that game machine.**
 
-Team no 10
+### Team no 10
 
 
-TEAM MEMBERS:
+### TEAM MEMBERS:
 
-          Pratyusha Katti
+###           Pratyusha Katti
 
-          Nischith Betageri
+###           Nischith Betageri
 
-          Pooja Savalagi
+###           Pooja Savalagi
 
-          Pradyumna Bilagi
+###           Pradyumna Bilagi
 
 
 
@@ -136,7 +137,7 @@ An IR sensor can measure the heat of an object as well as detects the motion.
 
 They are simple switch mechanism for controlling some aspects of machine. They are generally made up of hard material such as plastic or metal. The surface if flat or bent inwards in curve form to fit a user’s finger. The "push-button" has been utilized in calculators, push-button telephones, kitchen appliances, and various other mechanical and electronic devices, home and commercial.
 
-**# Cost estimation**
+# **Cost estimation**
 
 |Sl.No|Item|Price (in rupees per piece)|
 |-|-|-|
