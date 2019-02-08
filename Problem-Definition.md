@@ -1,33 +1,34 @@
 ## **Categorising the answers to questions asked to clients into objectives,constraints and, functions:**
 |Question|Answer|Category|
 |-|-|-|
-|1. To what age group of people do you target this machine?|8 to 17 year old children|Objective|
-|2. Should the device be portable?|Yes, it Should|Objective|
-|3.How will the device be used as?(Learning/Entertainment)|Entertainment|Objective|
-|4. should the device be easy to maintain|Yes|Objective|
-|5. What size the machine can be?|Not more than 2 feet in height|Constraint|
-|6.What is the maximum weight that the machine can be?|1 to 2kgs|Constraint|
+|1. To what age group of people do you target this machine?|8 to 12 year old children|Objective|
+|2. Should the device be portable?|Yes|Objective|
+|3. How will the device be used as?(Learning/Entertainment)|Entertainment|Objective|
+|4. Should the device be easy to maintain|Yes|Objective|
+|5. What size the machine can be?| 5X7X2 (LXBXH)|Constraint|
+|6. What is the maximum weight that the machine can be?|1 to 2kgs|Constraint|
 |7. Should the device be stationary or work in motion?|Stationary|Constraint|
-|8. Should the device feature multiplayer mode?|Not necessarily|Function|
-|9.Should the machine have musical effect?|Not Necessarily|Function|
-|10.Should the game machine require computer to work?|Not Necessarily|Function|
+|8. What should be the cost of product?|4000|Constraint|
+|9. Should the device feature single/multi player mode?|It should feature both player modes|Function|
+|10.Should the machine have musical effect?|Yes. It should have sound effects|Function|
+|10.Should the game machine require computer to work?|Yes, it should be computer operated|Function|
+|11. 
 ## **Requirement Obtained Through Basic Research And Customer Interaction:**
-|Sl.no|Requirements|
+|Sl.no|Based on the observation from Lit. survey|Requirements|
 |-|-|
-|1|It should be targeted to 8 to 17 year old children|
-|2|It should be portable|
-|3|It should be entertaining|
-|4|The device should be easy to maintain|
-|5|The device should be less than 2 kg|
-|6|Size of machine should be less than 2 feet in height|
-|7|It should be stationary|
-|7|It should not feature multi player mode|
-|8|It should have Musical effect|
-|9|It should work using a computer|
+|Based on audiences in the mall who are more inclined towards game activities|It should be suitable to 8 to 12 year old children|
+|Based on availability of place in malls|The machine should be portable|
+|Based on the users(i.e, children) the device should be engaging|It should be entertaining|
+|To reduce the cost of maintainance|The device should be easy to maintain|
+|Based on weight of machine to carry easily|The device should be less than 2 kg|
+|To carry it form production place to  usage place|Size of machine should be less than 2 feet in height|
+|To provide stable environment|It should be stationary|
+|Based on the purpose to entertain the player|It should have Musical effect|
+
 ## **Identifying designer's objectives:**
 |Sl.No.|Objectives|
 |-|-|
-|1|Age group|
+|1|The working of device should be suitable for age group of 8 to 12 year old|
 |2|Portable|
 |3|Entertaining|
 |4|Easy to maintain|
@@ -35,7 +36,7 @@
 ## **Prioritizing the identified design obectives:**
 |Objective|Age group|Portable|Entertaining|Easy to maintain|User friendly|Score|
 |-|-|-|-|-|-|-|
-|Age group|***|0|0|0|0|0|
+|Age group of 8 to 12 year olds|***|0|0|0|0|0|
 |Portable|1|***|0|0|0|1|
 |Entertaining|1|1|***|1|0|3|
 |Easy to maintain|1|1|0|***|0|2|
@@ -50,10 +51,10 @@
 
 4.Portable
 
-5.Age group
+5.Age group of 8 to 12 year old children
 
  Based on the information gathered through interaction with client and initial survey, the problem statement is formulated as follows:
-
+**Version 1.1**
 **"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable."**
 
 ## **Identifying Constraints:**
@@ -65,12 +66,12 @@
 3. Working state- it should work in stationary state
 
 Revised problem definition:
-
+**Version 1.2**
 **"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable.  the height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode."**
 
 ## **Establishing Functions:**
 
-1.It should not feature multi player mode.
+1.It should feature both the player modes.
 
 2.It should have musical effect.
 
@@ -79,4 +80,6 @@ Revised problem definition:
 
 Revised problem definition:
 
-**"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable.  the height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode.It should not feature multi player mode. It should have musical effect. It should use a computer to work"**
+**Version 1.3**
+
+**"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable. The height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. It should not feature multi player mode. It should have musical effect. It should use a computer to work"**
