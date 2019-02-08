@@ -82,6 +82,8 @@ Part 4 - Assembly and Configuration
 
 # **Components and sub-components:**
 
+DC motor, Servo motor,IR sensor,Arduino board, resistors, LEDs.
+
 ## **1.DC motors:**
 
 ![DC motor](https://4.imimg.com/data4/RN/GF/MY-15110710/dc-motor-small-size-3-to-9v-3000rpm-500x500.jpg)
@@ -139,14 +141,14 @@ They are simple switch mechanism for controlling some aspects of machine. They a
 |Sl.No|Components and sub components|Mechanisms/Working Principle identified|Links|
 |-|-|-|-|
 |1.|DC Motor|A DC motor is a device that converts electrical energy into mechanical energy. It works on the basis of Fleming's left hand rule|[DC motor](https://www.electronics-tutorials.ws/io/io_7.html)|
-|2.|Servo motor|A servo motor is an electrical device which can push or rotate an object|It works by using positive feedback system to control motion and position of the shaft|[Servo motor](https://www.edgefx.in/servo-motor-types-and-working-principle/)|
+|2.|Servo motor|A servo motor is an electrical device which can push or rotate an object.It works by using positive feedback system to control motion and position of the shaft|[Servo Motor](https://circuitdigest.com/article/servo-motor-basics)|
 |3.|Resistors|They work on principle that cross resistivity of resistance changes with respect to temperature.|[Resistors](https://learn.sparkfun.com/tutorials/resistors/all)|
 |4.|LED|They work by emitting light when electricity is supplied.|[LEDs](https://www.engineersgarage.com/electronic-components/leds-light-emitting-diode)|
 |5.|Breadboard|Electronic components are interconnected by inserting their leads or terminals into the holes and making connections through wires.|[Breadboard](https://www.sciencebuddies.org/science-fair-projects/references/how-to-use-a-breadboard)|
-|6.|Jumper wires| They are fitted by inserting their end connectors into the slots provided in a breadboard|[jumper wires](https://www.hunker.com/13414381/how-to-use-electrical-jumper-wires)|
-|7.|Arduino Board| It works by connecting it to a computer with a USB cable. The board can be programmed with Arduino software (IDE).|[arduino board](https://www.arduino.cc/en/Guide/ArduinoMega2560)|
-|8.|IR Sensor|An IR sensor detects thermal radiations. The emitter is an IR LED and detector is IR photodiode that is sensitive to IR light of the same wavelength as that emitted by the IR LED.|[ir sensor](https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/)|
-|9.|Push Buttons|It works on simple mechanism called push-to-make. Initially it remains off state, but when it is pressed, it allows the current to pass through it.|[push buttons](https://sciencing.com/push-switches-work-electrical-circuit-5030234.html)|
+|6.|Jumper wires| They are fitted by inserting their end connectors into the slots provided in a breadboard|[Jumper wires](https://www.hunker.com/13414381/how-to-use-electrical-jumper-wires)|
+|7.|Arduino Board| It works by connecting it to a computer with a USB cable. The board can be programmed with Arduino software (IDE).|[Arduino board](https://www.arduino.cc/en/Guide/ArduinoMega2560)|
+|8.|IR Sensor|An IR sensor detects thermal radiations. The emitter is an IR LED and detector is IR photodiode that is sensitive to IR light of the same wavelength as that emitted by the IR LED.|[IR sensor](https://www.elprocus.com/infrared-ir-sensor-circuit-and-working/)|
+|9.|Push Buttons|It works on simple mechanism called push-to-make. Initially it remains off state, but when it is pressed, it allows the current to pass through it.|[Push buttons](https://sciencing.com/push-switches-work-electrical-circuit-5030234.html)|
  
 
 # **Cost estimation**
