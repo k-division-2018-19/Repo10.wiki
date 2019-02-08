@@ -7,7 +7,7 @@ TEAM MEMBERS:
 
           Pratyusha Katti
 
-          Nischit Betageri
+          Nischith Betageri
 
           Pooja Salvagi
 
