@@ -52,7 +52,7 @@
 
 5.Age group
 
- Based on the information gathered through interaction with client, initial survey, and completing phase 1.1 the problem statement is formulated as follows:
+ Based on the information gathered through interaction with client and initial survey, the problem statement is formulated as follows:
 
 **"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable."**
 
