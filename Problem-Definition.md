@@ -1,7 +1,7 @@
 ## **Categorising the answers to questions asked to clients into objectives,constraints and, functions:**
 |Question|Answer|Category|
 |-|-|-|
-|1. To what age group of people do you target this machine?|8 to 12 year old children|Objective|
+|1. To what age group of people do you target this machine?|8 to 10 year old children|Objective|
 |2. Should the device be portable?|Yes|Objective|
 |3. How will the device be used as?(Learning/Entertainment)|Entertainment|Objective|
 |4. Should the device be easy to maintain|Yes|Objective|
@@ -30,19 +30,21 @@
 ## **Identifying designer's objectives:**
 |Sl.No.|Objectives|
 |-|-|
-|1|The working of device should be suitable for age group of 8 to 12 year old|
+|1|The working of device should be suitable for age group of 8 to 10 year old|
 |2|Portable|
 |3|Entertaining|
 |4|Easy to maintain|
 |5|User friendly|
+
 ## **Prioritizing the identified design obectives:**
 |Objective|Age group of 8 to 12 year old children|Portable|Entertaining|Easy to maintain|User friendly|Score|
 |-|-|-|-|-|-|-|
-|Age group of 8 to 12 year old children|***|0|0|0|0|0|
+|Age group of 8 to 10 year old children|***|0|0|0|0|0|
 |Portable|1|***|0|0|0|1|
 |Entertaining|1|1|***|1|0|3|
 |Easy to maintain|1|1|0|***|0|2|
 |User friendly|1|1|1|1|***|4|
+
 ## **Priority list**
 
 1.User friendly
@@ -53,7 +55,7 @@
 
 4.Portable
 
-5.Age group of 8 to 12 year old children
+5.Age group of 8 to 10 year old children
 
  Based on the information gathered through interaction with client and initial survey, the problem statement is formulated as follows:
 
@@ -61,7 +63,7 @@
 
 **Version 1.1**
 
-**"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable."**
+**"Design a game machine which is be user friendly, entertaining, easy to maintain, portable and, suitable for 8 to 10 year old children."**
 
 ## **Identifying Constraints:**
 
@@ -97,4 +99,4 @@
 
 **Version 1.3**
 
-**"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable. The height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. It should feature multi player as well as single player mode. It should have musical effect. It should use a computer to work.It should display result(Winner name, player who won in 3 trials, Least time taken to complete the game)."**
+**"Design a game machine for 8 to 10 year old children which should be user friendly, entertaining, easy to maintain, and, portable. The height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. It should feature multi player as well as single player mode. It should have musical effect. It should use a computer to work.It should display result(Winner name, player who won in 3 trials, Least time taken to complete the game)."**
