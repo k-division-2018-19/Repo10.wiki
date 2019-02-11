@@ -83,7 +83,7 @@
 
 **Version 1.2**
 
-**"Design a game machine for 8 to 17 year old children which should be user friendly, entertaining, easy to maintain, and, portable.  the height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. Its cost should be less than 4000 INR. Its production should be finished by 4 weeks from the start date"**
+**"Design a game machine which is be user friendly, entertaining, easy to maintain, portable and, suitable for 8 to 10 year old children. The height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. Its cost should be less than 4000 INR. Its production should be finished by 4 weeks from the start date"**
 
 ## **Establishing Functions:**
 
