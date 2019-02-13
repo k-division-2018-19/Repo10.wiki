@@ -14,6 +14,7 @@
 |11.Should the machine have musical effect?|Yes. It should have sound effects|Function|
 |12.Should the game machine require computer to work?|Yes, it should be computer operated|Function|
 |13. Should the device display result(winner name, time taken, player who won in 3 trials|Yes|Function|
+|14. Should it give indication after completion of game|Yes.|Function|
 
 ## **Requirement Obtained Through Basic Research And Customer Interaction:**
 |Sl.no|Based on the observation from Lit. survey|Requirements|
