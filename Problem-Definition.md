@@ -16,7 +16,7 @@
 |13.Should the game machine require any platform to work?|Yes.|Function|
 |14. Should the device display result(winner name, time taken, player who won in 3 trials|Yes|Function|
 |15. Should it give indication after completion of game|Yes.|Function|
-|16. Should the designer give extra chance after playing 5 games a day?|Yes.|Function| 
+|16. Should the ?|Yes.|Function| 
 
 ## **Requirement Obtained Through Basic Research And Customer Interaction:**
 |Sl.no|Based on the observation from Lit. survey|Requirements|
