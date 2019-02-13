@@ -38,7 +38,7 @@
 |5|User friendly|
 
 ## **Prioritizing the identified design obectives:**
-|Objective|Age group of 8 to 12 year old children|Portable|Entertaining|Easy to maintain|User friendly|Score|
+|Objective|Age group of 8 to 10 year old children|Portable|Entertaining|Easy to maintain|User friendly|Score|
 |-|-|-|-|-|-|-|
 |Age group of 8 to 10 year old children|***|0|0|0|0|0|
 |Portable|1|***|0|0|0|1|
