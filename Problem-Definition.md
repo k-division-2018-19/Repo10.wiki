@@ -10,11 +10,13 @@
 |7. Should the device be stationary or work in motion?|Stationary|Constraint|
 |8. What should be the cost of product?|4000|Constraint|
 |9.Should the product be completed in certain time?|Yes.|Constraint|
-|10. Should the device feature single/multi player mode?|It should feature both player modes|Function|
-|11.Should the machine have musical effect?|Yes. It should have sound effects|Function|
-|12.Should the game machine require computer to work?|Yes, it should be computer operated|Function|
-|13. Should the device display result(winner name, time taken, player who won in 3 trials|Yes|Function|
-|14. Should it give indication after completion of game|Yes.|Function|
+|10. What is the price to play the game once?|RS. 50|Constraint|
+|11. Should the device feature single/multi player mode?|It should feature both player modes|Function|
+|12.Should the machine have musical effect?|Yes. It should have sound effects|Function|
+|13.Should the game machine require any platform to work?|Yes.|Function|
+|14. Should the device display result(winner name, time taken, player who won in 3 trials|Yes|Function|
+|15. Should it give indication after completion of game|Yes.|Function|
+|16. Should the designer give extra chance after playing 5 games a day?|Yes.|Function| 
 
 ## **Requirement Obtained Through Basic Research And Customer Interaction:**
 |Sl.no|Based on the observation from Lit. survey|Requirements|
