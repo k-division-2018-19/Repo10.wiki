@@ -6,7 +6,7 @@
 |Inputs|Outputs|
 |-|-|
 |Energy-Electrical|Electrical-Display|
-|Token/Money|
+|Money|Token|
 |Input instructions|Processing|
 |Switches|On/Off the machine|
 ## **Task 2.3:** List the functions of the system shown in the video.
