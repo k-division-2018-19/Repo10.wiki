@@ -13,7 +13,7 @@
 
 ## **Task 2.3:** List the functions of the system:
 |1.|Attaining token    |
-||---------------------|
+|-|-|
 |2.|Inserting the token|
 |3.|Playing the game   |
 
