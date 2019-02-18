@@ -5,8 +5,8 @@
 ## **Task 2.2:** Listing the inputs, outputs of the system and represent black box model
 |Inputs|Outputs|
 |-|-|
-|Energy-Electrical||
-|Material-Token/Money|
-|Data-||
-
+|Energy-Electrical|Electrical-Display|
+|Token/Money|
+|Input instructions|Processing|
+|Switches|On/Off the machine|
 ## **Task 2.3:** List the functions of the system shown in the video.
