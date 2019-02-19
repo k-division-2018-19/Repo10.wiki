@@ -10,6 +10,9 @@
 |Input instructions|Processing|
 |Switches|On/Off the machine|
 
+## **Task 2.4:Complete the morphological chart by exploring the other alternative means of achieving functions.
+|Function|Mean1|Mean2|Mean3|Mean4|
+|-|-|-|-| 
 
 ## **Task 2.3:** List the functions of the system:
 |1.|Attaining token    |
