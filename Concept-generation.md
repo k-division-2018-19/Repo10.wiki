@@ -9,6 +9,8 @@
 |Money|Token|
 |Input instructions|Processing|
 |Switches|On/Off the machine|
+
+
 ![black box](https://user-images.githubusercontent.com/47032237/52993927-e61ebe00-343b-11e9-9112-068f49cc6e45.png)
 
 ## **Task 2.3:** List the functions of the system:
