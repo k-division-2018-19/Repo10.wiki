@@ -20,8 +20,11 @@
 |3.|Playing the game   |
 
 
-## **Task 2.3:** Complete the morphological chart by exploring the other alternative means of achieving functions.
+![function chart](https://user-images.githubusercontent.com/47032237/52993957-f9ca2480-343b-11e9-9c82-e5623e8b5da7.png)
+
+## **Task 2.4:** Complete the morphological chart by exploring the other alternative means of achieving functions.
 |Function|Mean1|Mean2|Mean3|Mean4|
 |-|-|-|-|-|
-
-![function chart](https://user-images.githubusercontent.com/47032237/52993957-f9ca2480-343b-11e9-9c82-e5623e8b5da7.png)
+|Attain token|Through money|Through coupon|-|-|
+|Insert the token|-|Through sensor|-|Through a hole|
+|Play the game|Wack a mole|Target game|Maze game|Ping pong ball shooting game|
