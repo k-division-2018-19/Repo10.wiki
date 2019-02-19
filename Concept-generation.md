@@ -37,7 +37,7 @@
 ## **Concept 2:Maze game**
 ![concept2](https://user-images.githubusercontent.com/47032237/52998821-39980880-344a-11e9-856e-70cce833bbb4.jpg)
 
-Concept 3: Ping pong shooting game
+## **Concept 3: Ping pong shooting game**
 ![concept3](https://user-images.githubusercontent.com/47032237/52998921-749a3c00-344a-11e9-8e00-fb532c7a62a1.jpg)
 
 ## **Concept 4: Whack a mole**
