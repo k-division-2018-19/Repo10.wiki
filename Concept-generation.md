@@ -27,7 +27,7 @@
 |Function|Mean1|Mean2|Mean3|Mean4|
 |-|-|-|-|-|
 |Attain token|Through cash|Through coupon|Detect through Credit or Debit|Manually detect|
-|Insert the token|-|Through sensor|Read customer card|Through a hole|
+|Insert the token|-|Through sensor(QR code)|Scan customer card|Through a hole|
 |Play the game|Wack a mole|Target game|Maze game|Ping pong ball shooting game|
 
 
