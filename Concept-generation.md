@@ -17,10 +17,5 @@
 |2.|Inserting the token|
 |3.|Playing the game   |
 
-## **Task 2.4:** Completing the morphological chart by exploring the other alternative means of achieving the functions
-|Function|Mean1|Mean2|Mean3|Mean4|
-|-|-|-|-|-|
-|Attain the token|Through money|Through token|Mean3|Mean4|
-|Insert the token|Mean1|Through sensor|Mean3|Through a hole|
-|Playing the game|Whack a mole|Target game|Maze game|Ping-pong ball shooting game|
+
 
