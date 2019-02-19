@@ -28,3 +28,6 @@
 |Attain token|Through money|Through coupon|-|-|
 |Insert the token|-|Through sensor|-|Through a hole|
 |Play the game|Wack a mole|Target game|Maze game|Ping pong ball shooting game|
+
+
+Concept 1;
