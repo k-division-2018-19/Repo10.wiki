@@ -39,4 +39,4 @@ Justifications:
 
 ## **Selected design:**
 Design 1:
-[Design idea 1](https://user-images.githubusercontent.com/47032237/53151910-3e8bc200-35da-11e9-8ac0-43229e345c0c.jpg)
+![design 1](https://user-images.githubusercontent.com/47032237/53151910-3e8bc200-35da-11e9-8ac0-43229e345c0c.jpg)
