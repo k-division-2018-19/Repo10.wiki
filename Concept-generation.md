@@ -24,7 +24,7 @@
 
 ![Glass box 2](https://user-images.githubusercontent.com/47032237/53150387-785ac980-35d6-11e9-89b4-4c2386b1f849.png)
 
-## **Task 2.4:** Complete the morphological chart by exploring the other alternative means of achieving functions.
+## **Task 2.4:** Completing the morphological chart by exploring the other alternative means of achieving functions.
 |Function|Mean1|Mean2|Mean3|Mean4|
 |-|-|-|-|-|
 |Display instructions|Audio file – Through speakers|On Board|LCD screen|LED display board|
