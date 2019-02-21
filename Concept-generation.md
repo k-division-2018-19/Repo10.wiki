@@ -20,6 +20,8 @@
 
 ![function chart](https://user-images.githubusercontent.com/47032237/53150333-582b0a80-35d6-11e9-96a9-d434b66e3c53.png)
 
+## **Task 2.3.2 Glass box representation of the system in terms of functional blocks:**
+
 ![Glass box 2](https://user-images.githubusercontent.com/47032237/53150387-785ac980-35d6-11e9-89b4-4c2386b1f849.png)
 
 ## **Task 2.4:** Complete the morphological chart by exploring the other alternative means of achieving functions.
