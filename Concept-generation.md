@@ -1,6 +1,6 @@
 # **Concept generation:**
 ## **Task 2.1:** For chosen need statement formulating the problem definition by listing objectives,constraints and functions. 
-![concept generation](https://user-images.githubusercontent.com/47032237/53149205-0fbe1d80-35d3-11e9-9d3e-3bafb25b5e8b.png)
+![concept generation](https://user-images.githubusercontent.com/47032237/53194853-601c9600-363a-11e9-8c4d-3cd1a710a715.png)
 
 ## **Task 2.2:** Listing the inputs, outputs of the system and represent black box model
 |Inputs|Outputs|
@@ -18,11 +18,11 @@
 |2.|Playing the game|
 
 
-![function chart](https://user-images.githubusercontent.com/47032237/53150333-582b0a80-35d6-11e9-96a9-d434b66e3c53.png)
+![function chart](https://user-images.githubusercontent.com/47032237/53194541-9a396800-3639-11e9-8cc2-00d42e890fa0.png)
 
 ## **Task 2.3.2 Glass box representation of the system in terms of functional blocks:**
 
-![Glass box 2](https://user-images.githubusercontent.com/47032237/53150387-785ac980-35d6-11e9-89b4-4c2386b1f849.png)
+![Glass box 2](https://user-images.githubusercontent.com/47032237/53194565-a6bdc080-3639-11e9-871e-17bcf2a171d5.png)
 
 ## **Task 2.4:** Completing the morphological chart by exploring the other alternative means of achieving functions.
 |Function|Mean1|Mean2|Mean3|Mean4|
