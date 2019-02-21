@@ -11,7 +11,7 @@
 |8. What should be the cost of product?|4000|Constraint|
 |9.Should the product be completed in certain time?|Yes.|Constraint|
 |10. What is the price to play the game once?|RS. 50|Constraint|
-|11. Should the device feature single/multi player mode?|It should feature both player modes|Function|
+|11. Should the device feature different difficulty level?|Yes|Function|
 |12.Should the machine have musical effect?|Yes. It should have sound effects|Function|
 |13.Should the game machine require any platform to work?|Yes.|Function|
 |14. Should the device display result(winner name, time taken, player who won in 3 trials|Yes|Function|
@@ -102,4 +102,4 @@
 
 **Version 1.3**
 
-**"Design a game machine for 8 to 10 year old children which should be user friendly, entertaining, easy to maintain, and, portable. The height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. It should feature multi player as well as single player mode. It should have musical effect. It should use a computer to work.It should display result(Winner name, player who won in 3 trials, Least time taken to complete the game)."**
+**"Design a game machine for 8 to 10 year old children which should be user friendly, entertaining, easy to maintain, and, portable. The height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. It should feature different difficulty level. It should have musical effect. It should use a computer to work.It should display result(Winner name, player who won in 3 trials, Least time taken to complete the game)."**
