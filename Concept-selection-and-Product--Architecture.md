@@ -34,8 +34,8 @@
 
 ## **The best concept selected is: Design Idea 1.**
 
-Justifications:
-
+## **Justifications:**
+![Justifications](https://user-images.githubusercontent.com/47032237/53198620-cf968380-3642-11e9-945d-cbd8bb13d2a7.png)
 
 ## **Selected design:**
 ## **Design 1:**
@@ -51,6 +51,7 @@ Justifications:
 
 ## **Identified sub system list:**
 |Sl.no|Sub system name|
+|-|-|
 |1|Game initiation subsystem|
 |2|Processing subsystem|
 |3|Display subsystem|
