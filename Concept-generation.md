@@ -32,14 +32,14 @@
 
 
 ## **Concept 1:**
-![concept1]()
+![concept1](https://user-images.githubusercontent.com/47032237/53151910-3e8bc200-35da-11e9-8ac0-43229e345c0c.jpg)
 
 ## **Concept 2:**
-![concept2]()
+![concept2](https://user-images.githubusercontent.com/47032237/53151956-5a8f6380-35da-11e9-87b9-22594e821914.jpg)
 
 ## **Concept 3:**
-![concept3]()
+![concept3](https://user-images.githubusercontent.com/47032237/53152002-76930500-35da-11e9-9162-4289c31a1913.jpg)
 
 ## **Concept 4:**
- ![Concept4]()
+ ![Concept4](https://user-images.githubusercontent.com/47032237/53152262-1781c000-35db-11e9-86d7-6148adf589c1.jpg)
 
