@@ -21,7 +21,7 @@
 |Suitable Age group of 8 to 10 year old children|5|
 
 # **PUGH Chart**
-|Objectives||Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
+|Objectives|Weightage|Design Idea 1|Design Idea 2|Design Idea 3|Design Idea 4|
 |-|-|-|-|-|-|
 |User friendly|8|+|+|Datum|--|
 |Entertaining|9|++|+|Datum|--|
