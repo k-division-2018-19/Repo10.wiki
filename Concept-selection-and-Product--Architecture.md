@@ -28,6 +28,10 @@
 |Easy to maintain|7|++|+|Datum|-|
 |Portable|6|+|++|Datum|-|
 |Suitable Age group of 8 to 10 year old children|5|0|0|Datum|-|
-|+ Score|-|46|40|-|0|
-|- Score|-|0|0|-|-59|
-|Total|-|46|40|-|-59|
+|+ Score||46|40||0|
+|- Score||0|0||-59|
+|Total||46|40||-59|
+
+## **The best concept selected is: Design Idea 1.**
+
+Justifications:
