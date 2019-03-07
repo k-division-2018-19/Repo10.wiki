@@ -40,7 +40,7 @@
 ## **Selected design:**
 ## **Design 1:**
 
-![design 1](https://user-images.githubusercontent.com/47032237/53151910-3e8bc200-35da-11e9-8ac0-43229e345c0c.jpg)
+![design 1](https://user-images.githubusercontent.com/47032237/53926461-81a16700-40a9-11e9-94db-340bdb682fdf.jpg)
 
 
 ## **Clustering of sub-function and function in to sub system in glass box/funtion tree:**
