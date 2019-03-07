@@ -45,7 +45,7 @@
 
 ## **Clustering of sub-function and function in to sub system in glass box/funtion tree:**
 
-![Clustering](https://user-images.githubusercontent.com/47032237/53196542-585ef080-363e-11e9-9cc5-674efc1e77d2.png)
+![Clustering](https://user-images.githubusercontent.com/47032237/53926360-2f604600-40a9-11e9-838d-ccad85df660e.png)
 
 
 
