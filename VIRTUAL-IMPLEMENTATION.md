@@ -10,6 +10,7 @@
 ## **3D Model:**
 ![s2 3d model(x axis)](https://user-images.githubusercontent.com/47032237/56513552-766aa380-6550-11e9-9c5a-91b7ab80efee.png)
 ![s2 3d model(y axis)](https://user-images.githubusercontent.com/47032237/56513093-f4c64600-654e-11e9-9aa5-b28157796f90.png)
+![https://user-images.githubusercontent.com/47032237/56514289-84b9bf00-6552-11e9-8f07-3acdc5f732d7.png](s2 3d model maze)
 ## **Flow Chart:**
 ## **Circuit Diagram:**
 ## **Bill Of Materials:**
