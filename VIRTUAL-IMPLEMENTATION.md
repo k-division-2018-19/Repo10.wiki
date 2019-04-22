@@ -1,5 +1,6 @@
 # **Sub-System 1:**
 ## **3D Model:**
+![s1 and s3 3d model](https://user-images.githubusercontent.com/47032237/56512948-7f5a7580-654e-11e9-832a-64be61aa988f.png)
 ## **Flow Chart:**
 ## **Circuit Diagram:**
 ## **Bill Of Materials:**
@@ -7,6 +8,8 @@
 
 # **Sub-System 2:**
 ## **3D Model:**
+![s2 3d model(x axis)](https://user-images.githubusercontent.com/47032237/56513552-766aa380-6550-11e9-9c5a-91b7ab80efee.png)
+![s2 3d model(y axis)](https://user-images.githubusercontent.com/47032237/56513093-f4c64600-654e-11e9-9aa5-b28157796f90.png)
 ## **Flow Chart:**
 ## **Circuit Diagram:**
 ## **Bill Of Materials:**
@@ -14,6 +17,7 @@
 
 # **Sub-System 3:**
 ## **3D Model:**
+![s1 and s3 3d model](https://user-images.githubusercontent.com/47032237/56512948-7f5a7580-654e-11e9-832a-64be61aa988f.png)
 ## **Flow Chart:**
 ## **Circuit Diagram:**
 ## **Bill Of Materials:**
