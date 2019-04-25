@@ -22,7 +22,7 @@
 ## **3D Model:**
 ![s1 and s3 3d model](https://user-images.githubusercontent.com/47032237/56512948-7f5a7580-654e-11e9-832a-64be61aa988f.png)
 ## **Flow Chart:**
-
+![s3 flowchart](https://user-images.githubusercontent.com/47032237/56753243-cbecbd80-67a7-11e9-9d2c-203271a44e1c.png)
 ## **Circuit Diagram:**
 ## **Bill Of Materials:**
 ![s3 bom](https://user-images.githubusercontent.com/47032237/56512106-1114b380-654c-11e9-9421-b8cd56f9daa5.png)
