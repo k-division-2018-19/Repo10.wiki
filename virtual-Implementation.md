@@ -26,5 +26,6 @@
 ## **Flow Chart:**
 ![s3 flowchart](https://user-images.githubusercontent.com/47032237/56753243-cbecbd80-67a7-11e9-9d2c-203271a44e1c.png)
 ## **Circuit Diagram:**
+![s3 circuit](https://user-images.githubusercontent.com/47032237/56756125-b62ec680-67ae-11e9-9009-c0405b27441a.png)
 ## **Bill Of Materials:**
 ![s3 bom](https://user-images.githubusercontent.com/47032237/56512106-1114b380-654c-11e9-9421-b8cd56f9daa5.png)
