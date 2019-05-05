@@ -4,7 +4,7 @@
 ## **Flow Chart:**
 ![s1 flowchart](https://user-images.githubusercontent.com/47032237/56751831-90042900-67a4-11e9-89ba-7c6decb0056b.png)
 ## **Circuit Diagram:**
-![s1 circuit](https://user-images.githubusercontent.com/47032237/56755890-2426be00-67ae-11e9-8a02-51099d0e465d.jpg)
+![s1 circuit](https://user-images.githubusercontent.com/47032237/57198377-afaf0480-6f8f-11e9-9a0e-da13926d902c.png)
 ## **Bill Of Materials:**
 ![s1 bom](https://user-images.githubusercontent.com/47032237/56512076-fb06f300-654b-11e9-9ece-199df77fbd8c.png)
 
@@ -16,7 +16,7 @@
 ## **Flow Chart:**
 ![s2 flowchart](https://user-images.githubusercontent.com/47032237/56752899-fee28180-67a6-11e9-9dbd-c7d14932ef4a.png)
 ## **Circuit Diagram:**
-![s2 circuit](https://user-images.githubusercontent.com/47032237/56755542-66033480-67ad-11e9-8b48-407c3fbd6d08.png)
+![s2 circuit](https://user-images.githubusercontent.com/47032237/57198365-7ececf80-6f8f-11e9-9461-a83b79b812c5.png)
 ## **Bill Of Materials:**
 ![s2 bom](https://user-images.githubusercontent.com/47032237/56512098-09eda580-654c-11e9-9f09-1c35f022295a.png)
 
@@ -26,6 +26,6 @@
 ## **Flow Chart:**
 ![s3 flowchart](https://user-images.githubusercontent.com/47032237/56753243-cbecbd80-67a7-11e9-9d2c-203271a44e1c.png)
 ## **Circuit Diagram:**
-![s3 circuit](https://user-images.githubusercontent.com/47032237/56756125-b62ec680-67ae-11e9-9009-c0405b27441a.png)
+![s3 circuit](https://user-images.githubusercontent.com/47032237/57198391-ce150000-6f8f-11e9-9060-54c59338dabe.png)
 ## **Bill Of Materials:**
 ![s3 bom](https://user-images.githubusercontent.com/47032237/56512106-1114b380-654c-11e9-9421-b8cd56f9daa5.png)
