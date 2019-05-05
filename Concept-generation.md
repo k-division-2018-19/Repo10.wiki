@@ -22,7 +22,7 @@
 
 ## **Task 2.3.2 Glass box representation of the system in terms of functional blocks:**
 
-![Glass box 2](https://user-images.githubusercontent.com/47032237/53194565-a6bdc080-3639-11e9-871e-17bcf2a171d5.png)
+![Glass box 2](https://user-images.githubusercontent.com/47032237/57198118-dae42480-6f8c-11e9-9f8a-e4b2d381e6e5.png)
 
 ## **Task 2.4:** Completing the morphological chart by exploring the other alternative means of achieving functions.
 |Function|Mean1|Mean2|Mean3|Mean4|
