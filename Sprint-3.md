@@ -1,5 +1,28 @@
 ## **Subsystem name:**
+Display subsystem
 ## **Fabrication plan**
+Display subsystem consists of buzzer and a LCD to display after game is over. Buzzer was connected to arduino and placed inside the box made in subsystem 1.  
 ## **Interaction aspect details**
+Once the player begins game, time is kept accounted. After 30 seconds, the buzzer beeps indicating game end and thereby interacting with sub system 2 and 1. The LCD displays game end text and thus interacting with Subsystem 1.
 ## **Program**
+cutout=30000
+
+if(TIME>cutout)
+    { 
+               
+                Serial.print("Time has ended");
+
+                lcd.clear();
+
+                lcd.print("GAME OVER");
+
+                tone(buzzer,1001);
+
+                delay(3000);
+
+                noTone(buzzer);
+                
+    }
+    
+
 ## **Built sub system photo**
