@@ -14,9 +14,9 @@
 |11. Should the device feature different difficulty level?|Yes|Function|
 |12.Should the machine have musical effect?|Yes. It should have sound effects|Function|
 |13.Should the game machine require any platform to work?|Yes.|Function|
-|14. Should the device display result(winner name, time taken, player who won in 3 trials|Yes|Function|
+|14. Should the device display game status?(game begin and game end)|Yes|Function|
 |15. Should it give indication after completion of game|Yes.|Function|
-|16. Should the ?|Yes.|Function| 
+
 
 ## **Requirement Obtained Through Basic Research And Customer Interaction:**
 |Sl.no|Based on the observation from Lit. survey|Requirements|
@@ -96,10 +96,10 @@
 
 3.It should use a computer to work.
 
-4.It should display result(Winner name, player who won in 3 trials, Least time taken to complete the game).
+4.It should display game status(game begin and game end).
 
 ### Revised problem definition:
 
 **Version 1.3**
 
-**"Design a game machine for 8 to 10 year old children which should be user friendly, entertaining, easy to maintain, and, portable. The height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. It should feature different difficulty level. It should have musical effect. It should use a computer to work.It should display result(Winner name, player who won in 3 trials, Least time taken to complete the game)."**
+**"Design a game machine for 8 to 10 year old children which should be user friendly, entertaining, easy to maintain, and, portable. The height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. It should feature different difficulty level. It should have musical effect. It should use a computer to work.It should display game status(game begin and game end)."**
