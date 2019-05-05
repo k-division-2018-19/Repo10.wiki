@@ -6,7 +6,7 @@ Game initiation sub-system consists of sensing presence of token and allowing th
 Token inserted into the slot is sensed by IR sensor and the player can control the board with help of push buttons and servos.
 ## **Program**
 
-`#include <LiquidCrystal_I2C.h>
+#include <LiquidCrystal_I2C.h>
 
 #include <Wire.h>
 
