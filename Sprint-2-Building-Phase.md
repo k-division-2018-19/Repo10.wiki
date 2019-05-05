@@ -5,8 +5,97 @@ Game processing sub-system consists of moving the maze using servos. This is ach
 two wooden planks were used to hold the axes. Aluminium metal stripes were cut into required size and bent into square shapes for x axis frame, y axis frame, and outer frame. Holes were drilled into y axes for servo one placing that controls x axis frame. Then another set of holes were drilled into the outer frame to place another servo which controls y axis frame. The frames with servos placed were fit properly and then this system was placed on the two wooden planks for movement as well as balancing the frames. 
 Control system has four push buttons. Two buttons used to control each servo. A game console was created using  mm foam board since it is light and easy to handle. Holes were drilled into the console for push buttons. The push buttons were then placed in order (up, right,left,down,and left). This was later integrated to circuits in sub-system 1.
 ## **Interaction aspect details**
-The player 
+The player has to move the ball from start point to end point by controlling the axis frames. The ball interacts with the board. The buttons interact with servos through Arduino mega micro controller. 
+## **Program** 
+#include <Servo.h>
 
-## **Program**
+Servo s1;
+Servo s2; 
+
+int pos1 = 90; 
+int pos2=90;
+//buttons
+int bs1,bs2,bs3,bs4;
+void setup() 
+{
+  Serial.begin(9600);
+  //servos
+  s1.attach(7);
+  s2.attach(6);
+  
+  s1.write(90);
+  s2.write(90);
+ //buttons
+  pinMode(2,INPUT);
+  pinMode(3,INPUT);
+  pinMode(4,INPUT);
+  pinMode(5,INPUT);
+   
+}
+
+int i;
+void loop() 
+{
+  if(IR_state==0)
+    {
+      int bs1=digitalRead(2);
+      int bs2=digitalRead(3);
+      int bs3=digitalRead(4);
+      int bs4=digitalRead(5);
+      if(bs1==LOW)
+        {
+          if(pos1<120)
+              {
+                   for(i=0;i<=15;i++)
+                    {
+                      s1.write(pos1+i);
+                      delay(15);
+                    }
+                    pos1=pos1+15;           
+              }
+              digitalWrite(2,HIGH);
+        }
+        else if(bs2==LOW)
+        {
+          if(pos1>50)
+          {
+            for(i=0;i>=-15;i--)
+            {
+            s1.write(pos1+i);
+            delay(15);
+            }
+            pos1=pos1-15;
+          }
+        digitalWrite(3,HIGH);
+        }
+       else if(bs3==LOW)
+        {
+          if(pos2<120)
+          {
+            for(i=0;i<=15;i++)
+            {
+              s2.write(pos2+i);
+              delay(15);
+              }
+              pos2=pos2+15;
+          }
+         digitalWrite(4,HIGH);
+        }
+        else if(bs4==LOW)
+        {
+          if(pos2>60)
+          {
+            for(i=0;i>=-15;i--)
+            {
+              s2.write(pos2+i);
+              delay(15);
+              }
+              pos2=pos2-15;
+          }
+         digitalWrite(5,HIGH);
+        }        
+    }
+}
+
 
 ## **Built sub system photo**
