@@ -18,7 +18,7 @@
 |2.|Playing the game|
 
 
-![function chart](https://user-images.githubusercontent.com/47032237/53194541-9a396800-3639-11e9-8cc2-00d42e890fa0.png)
+![function chart](https://user-images.githubusercontent.com/47032237/57198185-8ee5af80-6f8d-11e9-8340-96e1d57a2bd6.png)
 
 ## **Task 2.3.2 Glass box representation of the system in terms of functional blocks:**
 
