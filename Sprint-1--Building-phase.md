@@ -7,50 +7,96 @@ Token inserted into the slot is sensed by IR sensor and the player can control t
 ## **Program**
 
 `#include <LiquidCrystal_I2C.h>
+
 #include <Wire.h>
+
 I2C pins declaration
+
 LiquidCrystal_I2C lcd(0x27, 16, 2);
+
 time
+
 unsigned long startTime=0;
+
 void setup() 
+
 {
+
   //LCD
+
   lcd.init();//Initializing display
+
   lcd.backlight();//To Power ON the back light
+
 }
+
 void loop() 
+
 {
+
     
+
     int IR_state = digitalRead(10);
+
     noTone(buzzer);
+
    // lcd.clear();
+
     lcd.setCursor(036,0); //Defining positon to write from first row,first column .
+
     
+
     if(st==0)
+
     {
+
       lcd.clear();
+
       lcd.print(" ENTER TOKEN");}
+
       if(IR_state==0)
+
       {
+
         if(STOP==0)
+
         TIME=millis()-startTime;
+
         else
+
         TIME=0;
+
         if(st==0)
+
         {
+
           lcd.clear();
+
           lcd.print(" GAME BEGIN");
+
+
         }
+
         st++;
+
         lcd.setCursor(0,0); //Defining positon to write from first row,first column .
+
         Serial.print("Time= ");
+
         if(STOP==0)
+
         {              
+
           //read button values
+
           // perform the action by moving the specific servo in right direction
+
           //increment time
+
         }
+
       }
+
 }`
  
 
