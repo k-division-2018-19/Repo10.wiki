@@ -4,6 +4,6 @@
 ## **Flowchart:**
 ![flowchart](https://user-images.githubusercontent.com/47032237/56762612-df0a8800-67bd-11e9-9c86-bdb3f45332a8.png)
 ## **Circuit:**
-![circuit](https://user-images.githubusercontent.com/47032237/56762812-59d3a300-67be-11e9-834d-f51b05425773.png)
+![circuit](https://user-images.githubusercontent.com/47032237/57198531-8becbe00-6f91-11e9-9070-6b7eeb647aba.png)
 ## **BOM:**
 ![bom](https://user-images.githubusercontent.com/47032237/56763219-758b7900-67bf-11e9-8450-5a0995f5b882.png)
