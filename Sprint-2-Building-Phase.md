@@ -7,94 +7,173 @@ Control system has four push buttons. Two buttons used to control each servo. A 
 ## **Interaction aspect details**
 The player has to move the ball from start point to end point by controlling the axis frames. The ball interacts with the board. The buttons interact with servos through Arduino mega micro controller. 
 ## **Program** 
+
 #include <Servo.h>
 
 Servo s1;
-Servo s2; 
 
-int pos1 = 90; 
+Servo s2;
+
+int pos1 = 90;
+
 int pos2=90;
+
 //buttons
+`
 int bs1,bs2,bs3,bs4;
+
 void setup() 
+
 {
-  Serial.begin(9600);
-  //servos
-  s1.attach(7);
-  s2.attach(6);
-  
-  s1.write(90);
-  s2.write(90);
- //buttons
-  pinMode(2,INPUT);
-  pinMode(3,INPUT);
-  pinMode(4,INPUT);
-  pinMode(5,INPUT);
-   
+
+Serial.begin(9600);
+
+//servos
+
+s1.attach(7);
+
+s2.attach(6);
+
+s1.write(90);
+
+s2.write(90);
+
+//buttons
+
+pinMode(2,INPUT);
+
+pinMode(3,INPUT);
+
+pinMode(4,INPUT);
+
+pinMode(5,INPUT);
+
 }
 
 int i;
+
 void loop() 
+
 {
-  if(IR_state==0)
-    {
-      int bs1=digitalRead(2);
+
+if(IR_state==0)
+
+{
+
+       int bs1=digitalRead(2);
+
       int bs2=digitalRead(3);
+
       int bs3=digitalRead(4);
+
       int bs4=digitalRead(5);
+
       if(bs1==LOW)
+
         {
+
           if(pos1<120)
+
               {
+
                    for(i=0;i<=15;i++)
+
                     {
+
                       s1.write(pos1+i);
+
                       delay(15);
+
                     }
+
                     pos1=pos1+15;           
+
               }
+
               digitalWrite(2,HIGH);
+
         }
+
         else if(bs2==LOW)
+
         {
+
           if(pos1>50)
+
           {
+
             for(i=0;i>=-15;i--)
+
             {
+
             s1.write(pos1+i);
+
             delay(15);
+
             }
+
             pos1=pos1-15;
+
           }
+
         digitalWrite(3,HIGH);
+
         }
+
        else if(bs3==LOW)
+
         {
+
           if(pos2<120)
+
           {
+
             for(i=0;i<=15;i++)
+
             {
+
               s2.write(pos2+i);
+
               delay(15);
+
               }
+
               pos2=pos2+15;
+
           }
+
          digitalWrite(4,HIGH);
+
         }
+
         else if(bs4==LOW)
+
         {
+
           if(pos2>60)
+
           {
+
             for(i=0;i>=-15;i--)
+
             {
+
               s2.write(pos2+i);
+
               delay(15);
+
               }
+
               pos2=pos2-15;
+
           }
+
          digitalWrite(5,HIGH);
+
         }        
+
     }
+
 }
 
 
