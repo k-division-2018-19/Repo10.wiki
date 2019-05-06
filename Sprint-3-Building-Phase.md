@@ -5,9 +5,11 @@ Display subsystem consists of buzzer and a LCD to display after game is over. Bu
 ## **Interaction aspect details**
 Once the player begins game, time is kept accounted. After 30 seconds, the buzzer beeps indicating game end and thereby interacting with sub system 2 and 1. The LCD displays game end text and thus interacting with Subsystem 1.
 ## **Program**
+
 cutout=30000
 
 if(TIME>cutout)
+
     { 
                
                 Serial.print("Time has ended");
@@ -26,3 +28,6 @@ if(TIME>cutout)
     
 
 ## **Built sub system photo**
+
+![1](https://user-images.githubusercontent.com/47032237/57250020-1aca0b00-7064-11e9-873d-74aed10cfe90.jpg)
+![2](https://user-images.githubusercontent.com/47032237/57250023-1b62a180-7064-11e9-94d6-aebfd93fddf3.jpg)
