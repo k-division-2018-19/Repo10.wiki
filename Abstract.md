@@ -1,0 +1,3 @@
+The machine is designed to serve the purpose of the need statement "Game Machine". This is a time and token based game machine. It can be controlled through a console made up of foam sheet that consists push buttons. The bot designed by us is feasible and portable. The machine was made keeping in mind that it should have easy to understand as well as operate design. The initiation and termination of game is integrated into one part. 
+We used two heavy torque(metal) Servo Motors for the movement of the maze board. The framework of the machine is made up of aluminium stripes.
+It can be used as a prototype for games in Malls/Shopping centres.
