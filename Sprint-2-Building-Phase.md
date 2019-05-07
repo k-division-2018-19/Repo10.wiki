@@ -6,8 +6,11 @@ two wooden planks were used to hold the axes. Aluminium metal stripes were cut i
 Control system has four push buttons. Two buttons used to control each servo. A game console was created using  mm foam board since it is light and easy to handle. Holes were drilled into the console for push buttons. The push buttons were then placed in order (up, right,left,down,and left). This was later integrated to circuits in sub-system 1.
 ## **Interaction aspect details**
 1.The player has to move the ball from start point to end point by controlling the axis frames. The ball interacts with the board. 
+
 2. The buttons interact with servos through Arduino mega micro controller.
+
 External electrical energy is supplied to Servos. This is converted to mechanical energy by moving the servo motors. 
+
 ## **Program** 
 
 #include <Servo.h>
