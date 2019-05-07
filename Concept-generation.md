@@ -1,6 +1,6 @@
 # **Concept generation:**
 ## **Task 2.1:** For chosen need statement formulating the problem definition by listing objectives,constraints and functions. 
-**"Design a game machine for 8 to 10 year old children which should be user friendly, entertaining, easy to maintain, and, portable. The height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. It should feature different difficulty level. It should have musical effect. It should use a computer to work.It should display game status(game begin and game end)."**
+**"Design a game machine for 8 to 10 year old children which should be user friendly, entertaining, easy to maintain, and, portable. The height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. It should feature different difficulty level. It should have musical effect.It should display game status(game begin and game end)."**
 
 ## **Task 2.2:** Listing the inputs, outputs of the system and represent black box model
 |Inputs|Outputs|
