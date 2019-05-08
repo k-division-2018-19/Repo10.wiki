@@ -21,7 +21,7 @@
 ## **Requirement Obtained Through Basic Research And Customer Interaction:**
 |Sl.no|Based on the observation from Lit. survey|Requirements|
 |-|-|-|
-|1|Based on audiences in the mall who are more inclined towards game activities|It should be suitable to 8 to 12 year old children|
+|1|Based on audiences in the mall who are more inclined towards game activities|It should be suitable to 8 to 10 year old children|
 |2|Based on availability of place in malls|The machine should be portable|
 |3|Based on the users(i.e, children) the device should be engaging|It should be entertaining|
 |4|To reduce the cost of maintenance|The device should be easy to maintain|
@@ -94,12 +94,10 @@
 
 2.It should have musical effect.
 
-3.It should use a computer to work.
-
-4.It should display game status(game begin and game end).
+3.It should display game status(game begin and game end).
 
 ### Revised problem definition:
 
 **Version 1.3**
 
-**"Design a game machine for 8 to 10 year old children which should be user friendly, entertaining, easy to maintain, and, portable. The height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. It should feature different difficulty level. It should have musical effect. It should use a computer to work.It should display game status(game begin and game end)."**
+**"Design a game machine for 8 to 10 year old children which should be user friendly, entertaining, easy to maintain, and, portable. The height of the machine should not exceed 2 feet and weight should be less than 2 kg. The device should work only in stationary mode. It should feature different difficulty level. It should have musical effect.It should display game status(game begin and game end)."**
